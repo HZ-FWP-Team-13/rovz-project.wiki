@@ -29,6 +29,6 @@ Tim, Nikolay, Manon and Viktoria were present for the whole day.
 Jonah was present online, as he communicated in the morning.
 Hesham was absent, but didn't communicate this.
 - Morning: Lecture
-- After lecture: Tim and Nikolay worked on the presentation for the demo, Manon updated the wiki and wrote System Context and Intro to the report
+- After lecture: Tim and Nikolay worked on the presentation for the demo, Manon updated the wiki and wrote System Context and Intro to the report and worked on her part of the elicitation plan, Viktoria worked on her part of the elicitation plan
 - Afternoon: Retrospective and Demo
 
