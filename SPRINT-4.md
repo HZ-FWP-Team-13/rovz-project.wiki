@@ -1,0 +1,35 @@
+MONDAY 25-04-2022
+- Demonstration
+- Assigning roles
+- Sprint planning
+- Revising documents
+
+TUESDAY 26-04-2022
+- Revising documents
+- Delivering prototype to the client
+- Team building (playing video games)
+
+WEDNESSDAY 27-04-2022
+KING'S DAY - NO WORK
+
+THURSDAY 28-04-2022
+- Basic Vagrant setup
+- Unity vs TypeScript discussion and conclusion
+- Simple game design document
+
+FRIDAY 29-04-2022
+
+
+
+---SPRING HOLIDAY---
+
+MONDAY 09-05-2022
+
+TUESDAY 10-05-2022
+
+WEDNESSDAY 11-05-2022
+
+THURSDAY 12-05-2022
+
+FRIDAY 13-05-2022
+
