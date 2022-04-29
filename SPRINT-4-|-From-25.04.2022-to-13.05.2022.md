@@ -19,7 +19,7 @@ THURSDAY 28-04-2022
 - Meeting with Rimmert
 
 FRIDAY 29-04-2022
-
+- UML diagram
 
 
 ---SPRING HOLIDAY---
