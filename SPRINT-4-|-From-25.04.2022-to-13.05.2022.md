@@ -25,6 +25,9 @@ FRIDAY 29-04-2022
 ---SPRING HOLIDAY---
 
 MONDAY 09-05-2022
+-- individual work 
+- Vick worked on the portfolio
+- Jonah and Nikolay worked on the Q4 assignments
 
 TUESDAY 10-05-2022
 
