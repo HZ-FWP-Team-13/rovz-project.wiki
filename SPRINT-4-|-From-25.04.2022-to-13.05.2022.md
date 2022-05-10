@@ -25,14 +25,16 @@ FRIDAY 29-04-2022
 ---SPRING HOLIDAY---
 
 MONDAY 09-05-2022
--- individual work 
+-- (the lecture was from 9:00 till 10:00)individual work 5h~
 - Vick worked on the portfolio
 - Jonah and Nikolay worked on the Q4 assignments
 
 TUESDAY 10-05-2022
+-- 4,5h~ (the lecture was postponed this morning and started at 10:35 till 12:00)
 - we had meeting with our project teacher Rimmert and he suggested making a retrospective again to see how the team changed.
 - we finished making the initial UML diagram and made a base for the game
 by copying most stuff from previous game projects, vagrant setup done by all of the team
+- Nikolay and Vick joined after the lecture
 
 WEDNESSDAY 11-05-2022
 
