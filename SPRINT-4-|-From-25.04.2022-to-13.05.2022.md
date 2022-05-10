@@ -19,7 +19,7 @@ THURSDAY 28-04-2022
 - Meeting with Rimmert
 
 FRIDAY 29-04-2022
-- UML diagram
+- working on UML diagram
 
 
 ---SPRING HOLIDAY---
@@ -30,6 +30,9 @@ MONDAY 09-05-2022
 - Jonah and Nikolay worked on the Q4 assignments
 
 TUESDAY 10-05-2022
+- we had meeting with our project teacher Rimmert and he suggested making a retrospective again to see how the team changed.
+- we finished making the initial UML diagram and made a base for the game
+by copying most stuff from previous game projects, vagrant setup done by all of the team
 
 WEDNESSDAY 11-05-2022
 
