@@ -37,8 +37,13 @@ by copying most stuff from previous game projects, vagrant setup done by all of 
 - Nikolay and Vick joined after the lecture
 
 WEDNESSDAY 11-05-2022
+-- J,V,T was working from home 5 hours~
 
 THURSDAY 12-05-2022
+-- 5h~ (the lecture was till 11:00)
+- done major work for FOV (almost done)
+- win or fail state almost done too
+- Tim was working from home?
 
 FRIDAY 13-05-2022
 
