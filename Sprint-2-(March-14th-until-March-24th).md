@@ -1,3 +1,12 @@
+# TEAM ROLES FOR SPRINT 2
+Tim Meiners - Developer
+Nikolay Favorskiy - Developer
+Jonah Zwanenburg - Team Coach
+Viktoria Žiaková - On-Site Customer
+Manon Mampaey- Tracker
+
+
+
 # Monday 21-03
 **Attendance:**
 Jonah, Tim, Nikolay and Viktoria were present the whole day.
