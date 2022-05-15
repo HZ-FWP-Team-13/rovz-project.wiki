@@ -1,3 +1,9 @@
+# TEAM ROLES FOR SPRINT 4
+ - Tim Meiners - Team Coach
+ - Nikolas Favorskiy - On-Site Customer
+ - Jonah Zwanenburg - Developer
+ - Viktoria Žiaková - Tracker
+
 MONDAY 25-04-2022
 - Demonstration
 - Assigning roles
