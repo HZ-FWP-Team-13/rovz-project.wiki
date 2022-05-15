@@ -1,9 +1,9 @@
 # TEAM ROLES FOR SPRINT 2
-Tim Meiners - Developer
-Nikolay Favorskiy - Developer
-Jonah Zwanenburg - Team Coach
-Viktoria Žiaková - On-Site Customer
-Manon Mampaey- Tracker
+ - Tim Meiners - Developer
+ - Nikolay Favorskiy - Developer
+ - Jonah Zwanenburg - Team Coach
+ - Viktoria Žiaková - On-Site Customer
+ - Manon Mampaey- Tracker
 
 
 
