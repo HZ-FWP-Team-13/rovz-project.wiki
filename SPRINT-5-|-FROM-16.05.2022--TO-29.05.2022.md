@@ -12,7 +12,7 @@
  
  - Started the day with a lecture on Laravel Homestead.
  - Nikolas and Jonah worked on code for the game.
- - Tim attempted (but failed) to set up a homestead environment.
+ - Tim attempted (but failed) to set up a homestead environment (and document the process thereof).
  - Viktoria attempted to participate with coding, but her replacement laptop was too slow to do anything.
  - We went for a walk together during lunch break :)
 
