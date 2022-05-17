@@ -8,6 +8,16 @@
 ***
 
 # MONDAY 16-05-2022
+ - In attendance: All members
+ 
+ - Started the day with a lecture on Laravel Homestead.
+ - Nikolas and Jonah worked on code for the game.
+ - Tim attempted (but failed) to set up a homestead environment.
+ - Viktoria attempted to participate with coding, but her replacement laptop was too slow to do anything.
+ - We went for a walk together during lunch break :)
+
+
+
 
 # TUESDAY 17-05-2022
 
