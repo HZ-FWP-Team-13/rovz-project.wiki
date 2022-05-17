@@ -52,4 +52,4 @@ by copying most stuff from previous game projects, vagrant setup done by all of 
 - Tim was working from home?
 
 # FRIDAY 13-05-2022
-
+-- a little bit of work done but it was a day off for most of the team
