@@ -21,13 +21,13 @@ Story Points earned:
 
 # TUESDAY 17-05-2022
 ATTENDANCE
- - All members were present
+ - All members were present at the HZ
  
 WORK DONE
  - Started the day with a lecture on Laravel Homestead.
  - Nikolas and Jonah worked on code for the game.
  - Tim finished setting up Laravel Homestead and worked on a Car class.
- - Viktoria had her old laptop returned ...???
+ - Viktoria had her old laptop returned and ... ???
 
 Story Points earned:
 
@@ -51,12 +51,21 @@ ATTENDANCE
 WORK DONE
 - Tim refactored the Transform class and created a Vector2 class, and started working on collisions using SAT.
 - Jonah and Nikolas worked on the Mesh class.
-- Viktoria did not participate.
+- Viktoria was sick the entire day.
 
 Story Points earned:
 
-
 # FRIDAY 20-05-2022
+ATTENDANCE
+- Tim attended the morning workshop with Jonah joining later.
+- Nikolas was feeling tired, but joined online later that day to close the week.
+- Viktoria was sick the entire day.
+
+WORK DONE
+- Tim and Jonah participated in pair programming to check the collision code.
+- Tim and Jonah participated in team-building activities while waiting for the weather to clear.
+
+Story Points earned:
 
 ***
 
