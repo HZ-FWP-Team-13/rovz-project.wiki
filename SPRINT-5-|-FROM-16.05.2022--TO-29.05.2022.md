@@ -70,6 +70,13 @@ Story Points earned:
 ***
 
 # MONDAY 21-05-2022
+ATTENDANCE
+- All members were present
+
+WORK DONE
+- Tim worked on implementing the Collision class and ironing out bugs.
+- Viktoria was catching up to speed with the project.
+- Jonah and Viktoria started work on menu code.
 
 # TUESDAY 22-05-2022
 
