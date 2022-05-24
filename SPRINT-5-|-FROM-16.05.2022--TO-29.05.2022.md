@@ -1,3 +1,7 @@
+Story points: Tasks are given 1-5 story points, based on difficulty (the more difficult the task, the more story points).
+It should also be noted that during this Sprint, the team more or less developed a game engine from scratch.
+
+
 # TEAM ROLES
 - Team Coach - Nikolas Favorksiy
 - On-Site Custom - Jonah Zwanenburg
@@ -17,7 +21,7 @@ WORK DONE
  - Viktoria attempted to participate with coding, but her replacement laptop was too slow to do anything.
  - We went for a walk together during lunch break :)
 
-Story Points earned:
+Story Points Earned:
 
 # TUESDAY 17-05-2022
 ATTENDANCE
@@ -26,20 +30,20 @@ ATTENDANCE
 WORK DONE
  - Started the day with a lecture on Laravel Homestead.
  - Nikolas and Jonah worked on code for the game.
- - Tim finished setting up Laravel Homestead and worked on a Car class.
- - Viktoria had her old laptop returned and ... ???
+ - Tim finished setting up Laravel Homestead (+2SP) and worked on a Car class (which was later scrapped due to working on the engine, although the proof of concept might be used later).
+ - Viktoria had her old laptop returned.
 
 Story Points earned:
 
 # WEDNESSDAY 18-05-2022
 ATTENDANCE
 - Tim was sick the entire day.
-- Nikolas and Jonah were working from 10:00 to 16:00.
 - Viktoria was not feeling well and spent her day at home for the majority of the day.
+- Nikolas and Jonah worked from 10:00 to 16:00
 
 WORK DONE
 - Tim attempted to implement code for detecting collision on rotated rectangles.
-- Jonah and Nikolas refactored the entire game (impressive).
+- Jonah and Nikolas implemented FOV (2SP)
 
 Story Points earned:
 
@@ -49,9 +53,8 @@ ATTENDANCE
 - Viktoria was sick the entire day.
 
 WORK DONE
-- Tim refactored the Transform class and created a Vector2 class, and started working on collisions using SAT.
+- Tim refactored the Transform class (+2SP) and created a Vector2 class (+1SP), and started working on collisions using SAT.
 - Jonah and Nikolas worked on the Mesh class.
-- Viktoria was sick the entire day.
 
 Story Points earned:
 
@@ -74,11 +77,15 @@ ATTENDANCE
 - All members were present
 
 WORK DONE
-- Tim worked on implementing the Collision class and ironing out bugs.
+- Tim worked on finished work on the Collision class. (+3 SP)
 - Viktoria was catching up to speed with the project.
 - Jonah and Viktoria started work on menu code.
 
+Story Points Earned: 
+
 # TUESDAY 22-05-2022
+--- PRIMARY SCHOOL VISIT ---
+
 
 # WEDNESSDAY 23-05-2022
 
